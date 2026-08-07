@@ -24,7 +24,7 @@ Desenvolvedora focada em frontend com experiência em projetos reais — de SaaS
 
 ### Atividade
 
-![Gráfico de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=Naelly03&theme=github-compact&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&hide_border=true)
+![Gráfico de contribuições](https://github-readme-activity-graph.vercel.app/graph?username=Naelly03&theme=github-compact&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&hide_border=true&area=true&area_color=ffffff)
 
 ### Contato
 
@@ -32,4 +32,4 @@ Desenvolvedora focada em frontend com experiência em projetos reais — de SaaS
 |---|---|
 | <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg" width="18" style="filter:invert(1)"/> | [linkedin.com/in/naelly-vitória](https://www.linkedin.com/in/naelly-vitória-34613a20b) |
 | <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/vercel.svg" width="18" style="filter:invert(1)"/> | [portifolio-nine-theta-68.vercel.app](https://portifolio-nine-theta-68.vercel.app/) |
-| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/gmail.svg" width="18" style="filter:invert(1)"/> | [naellyvitoria@gmail.com](mailto:naellyvitoria@gmail.com) |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/gmail.svg" width="18" style="filter:invert(1)"/> | [naellyvitoria8@gmail.com](mailto:naellyvitoria@gmail.com) |
