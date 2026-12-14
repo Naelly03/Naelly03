@@ -4,7 +4,7 @@
 
 **`Desenvolvedora Full-Stack & Mobile`**
 
-Desenvolvedora focada em frontend com experiência em projetos reais — de SaaS financeiro a apps com elementos de RPG. Atualmente trabalhando com React Native e Node.js.
+Desenvolvedora full-stack e mobile, com um carinho especial pelo frontend. Trabalho principalmente com React Native, Next.js e Node.js, e já construí desde apps com elementos de RPG até soluções com IoT.
 
 ---
 
